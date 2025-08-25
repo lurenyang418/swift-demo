@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-demo}/soto-cli",
+            "name": "Debug soto-cli (soto-cli)",
+            "program": "${workspaceFolder:swift-demo}/soto-cli/.build/debug/soto-cli",
+            "preLaunchTask": "swift: Build Debug soto-cli (soto-cli)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-demo}/soto-cli",
+            "name": "Release soto-cli (soto-cli)",
+            "program": "${workspaceFolder:swift-demo}/soto-cli/.build/release/soto-cli",
+            "preLaunchTask": "swift: Build Release soto-cli (soto-cli)"
+        }
+    ]
+}
